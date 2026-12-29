@@ -4,6 +4,8 @@ Laboratório de biologia para explorar moléculas, células e replicação do DN
 
 **[Abrir no navegador](https://ahb-bio.github.io/orbital-3d/)** · **[Downloads para Windows e Android](https://github.com/ahb-bio/orbital-3d/releases/latest)**
 
+**[Manual de uso](MANUAL.md)** · [Configurar as mãos](MANUAL.md#configurar-as-mãos) · [Atualizar no Android](MANUAL.md#atualizar-no-android)
+
 ## Primeiros passos
 
 - **Windows** — abra o site no Edge ou Chrome. Também é possível baixar o HTML da Release e abri-lo no navegador. A versão web carrega bibliotecas e modelos pela internet.
@@ -15,14 +17,14 @@ As representações são didáticas. O tamanho das organelas, as formas das enzi
 
 ## Privacidade
 
-A detecção de mãos usa o dispositivo local. O reconhecimento de voz opcional da versão web pode enviar áudio ao serviço do navegador. O aplicativo Android solicita somente a câmera. A versão Android não inclui todos os controles de gravação e voz da versão web.
+A detecção de mãos usa o dispositivo local. O reconhecimento de voz opcional da versão web pode enviar áudio ao serviço do navegador. O Android usa a câmera para gestos e internet para verificar atualizações no GitHub. Desde a versão 3.8, o download depende da sua escolha e a instalação exige confirmação do Android. A versão 3.7 precisa ser atualizada manualmente uma vez. A versão Android não inclui todos os controles de gravação e voz da versão web.
 
 ## Código e distribuição
 
 - docs/index.html é a versão Windows e a origem do GitHub Pages no branch main.
 - android contém a interface móvel, a Activity, o manifesto e a preparação de recursos.
 - Para gerar um APK local, entre em android e execute build.ps1 com PowerShell 7.4+, JDK 17, Node 20+, Android SDK 35 e Build Tools 35.0.0. Configure JAVA_HOME, ANDROID_HOME, ORBITAL_KEYSTORE, ORBITAL_ALIAS e ORBITAL_PASSWORD. Use uma chave própria para builds independentes. Apenas a chave original permite atualizar as instalações oficiais.
-- Para publicar uma nova versão, atualize as interfaces e os números do manifesto, teste, envie o código ao main e execute o script release.ps1 com a versão e o caminho do APK assinado. O script exige GitHub CLI autenticada e apksigner no PATH. Ele verifica a assinatura e publica os arquivos Android, Windows e SHA256SUMS.txt no mesmo lançamento. As atualizações do Pages acompanham a pasta docs.
+- Para publicar uma nova versão, atualize as interfaces e os números do manifesto, teste, envie o código ao main e execute o script release.ps1 com a versão e o caminho do APK assinado. O script exige GitHub CLI autenticada e apksigner e aapt2 no PATH. Ele verifica a assinatura e publica os arquivos Android, Windows e SHA256SUMS.txt no mesmo lançamento. As atualizações do Pages acompanham a pasta docs.
 
 ## Componentes
 
