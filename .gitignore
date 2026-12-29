@@ -1,0 +1,9 @@
+*.key
+*.p12
+*.jks
+*.keystore
+*.apk
+*.env
+.env*
+android/build/
+local.properties
