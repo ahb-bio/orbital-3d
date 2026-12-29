@@ -2,6 +2,8 @@
 
 [Iniciar no navegador](https://ahb-bio.github.io/orbital-3d/) · [Baixar a versão estável](https://github.com/ahb-bio/orbital-3d/releases/latest) · [Voltar ao projeto](README.md)
 
+Na versão 3.9, toque em **Ajuda** para consultar o manual dentro do aplicativo. No Android, o botão fica na barra inferior em modo retrato e o manual funciona offline. Busque por **pinça**, por exemplo, e toque em **Fechar** para retomar os gestos.
+
 ## Comece em um minuto
 
 1. No Windows, abra o site no Edge ou Chrome. No Android 8 ou superior, instale o APK oficial e mantenha o Android System WebView atualizado.

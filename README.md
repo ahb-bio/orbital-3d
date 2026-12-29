@@ -6,6 +6,8 @@ Laboratório de biologia para explorar moléculas, células e replicação do DN
 
 **[Manual de uso](MANUAL.md)** · [Configurar as mãos](MANUAL.md#configurar-as-mãos) · [Atualizar no Android](MANUAL.md#atualizar-no-android)
 
+Na versão 3.9, toque em **Ajuda** para consultar o manual dentro do aplicativo. No Android, o botão fica na barra inferior em modo retrato e o manual funciona offline. Busque por **pinça**, por exemplo, e toque em **Fechar** para retomar os gestos.
+
 ## Primeiros passos
 
 - **Windows** — abra o site no Edge ou Chrome. Também é possível baixar o HTML da Release e abri-lo no navegador. A versão web carrega bibliotecas e modelos pela internet.
